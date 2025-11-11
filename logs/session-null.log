@@ -1,0 +1,3 @@
+{"timestamp":"2025-11-10T10:33:38.752Z","type":"info","context":"MCPServer","message":"MCP服务器已初始化"}
+{"timestamp":"2025-11-10T10:33:38.753Z","type":"info","context":"MCPServer","message":"MCP服务器传输层已连接"}
+{"timestamp":"2025-11-10T10:33:38.756Z","type":"info","context":"MCPServer","message":"返回工具列表，共27个工具"}
